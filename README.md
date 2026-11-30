@@ -1,4 +1,6 @@
-<img width="2205" height="735" alt="KakaoTalk_20261020_212809490" src="https://github.com/user-attachments/assets/389c3ff3-fdd2-463a-9e40-35725daed5cd" />
+<img width="3123" height="1396" alt="KakaoTalk_20261130_161051061" src="https://github.com/user-attachments/assets/13501e61-5a2f-4b5e-8231-6d2391e26c53" />
+
+> My OC '0rtist'.
 
 ## 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
 - Call me 0rtist/0rt.
@@ -23,4 +25,8 @@
 - Trapped with Jester
 - Monsterxmediator
 
-<img width="2205" height="735" alt="KakaoTalk_20261020_212809490" src="https://github.com/user-attachments/assets/389c3ff3-fdd2-463a-9e40-35725daed5cd" />
+<hr>
+
+<img width="3123" height="1396" alt="KakaoTalk_20261130_200954269" src="https://github.com/user-attachments/assets/34bbc6cb-4db5-40d6-8f87-9cf44e3eb2e9" />
+
+> My Female/Male OC '0rtist'.

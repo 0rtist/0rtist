@@ -1,3 +1,5 @@
+<img width="2205" height="735" alt="KakaoTalk_20261020_212809490" src="https://github.com/user-attachments/assets/389c3ff3-fdd2-463a-9e40-35725daed5cd" />
+
 ## 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
 - Call me 0rtist/0rt.
 - I'm usually sit in TFC fandom area. Might be semi-afk/afk; but feel free to come up and chat with me. (unless in DNI criteria)
@@ -20,3 +22,5 @@
 - Homicipher
 - Trapped with Jester
 - Monsterxmediator
+
+<img width="2205" height="735" alt="KakaoTalk_20261020_212809490" src="https://github.com/user-attachments/assets/389c3ff3-fdd2-463a-9e40-35725daed5cd" />

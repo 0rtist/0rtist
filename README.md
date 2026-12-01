@@ -7,7 +7,7 @@
 - I'm usually sit in TFC fandom area. Might be semi-afk/afk; but feel free to come up and chat with me. (unless in DNI criteria)
 
 ## 𝐀 𝐅𝐞𝐰 𝐃𝐨𝐧'𝐭𝐬 𝐨𝐟 𝐌𝐢𝐧𝐞
-- I do not allow any of my OC/cosplay to be copied. You can take inspo if you ask my permission first. (as long as not too similar to the original)
+- I do not allow any of my OC/cosplays to be copied. You can take inspo if you ask my permission first. (as long as not too similar to the original)
 - Do not send random friend requests as they will be ignored. Talk to me first!
 
 ## 𝐃𝐨 𝐍𝐨𝐭 𝐈𝐧𝐭𝐞𝐫𝐚𝐜𝐭
